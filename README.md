@@ -37,8 +37,8 @@
 ### Stats
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=frukt17&show_icons=true&theme=dark_github&" alt="GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=frukt17&layout=compact&theme=dark_github&" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=frukt17&show_icons=true&theme=dark_github&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=frukt17&layout=compact&theme=dark_github&hide_border=true" alt="Top Languages" />
 </div>
 
 <!--
