@@ -4,8 +4,7 @@
 
 <p align="center">
   Software engineering student focused on Linux systems, networking, security, and backend tooling. <br>
-  I treat languages and systems as practical tools to build reliable, reproducible and в
-secure environments.
+  I treat languages and systems as practical tools to build reliable, reproducible and secure environments.
 </p>
 
 ---
